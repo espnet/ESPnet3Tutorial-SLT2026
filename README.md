@@ -32,7 +32,7 @@ Main slide deck: [SLT 2026 tutorial slides](https://docs.google.com/presentation
 
 We discuss how foundation models are changing speech research and why speech-specific frameworks remain important. We then introduce ESPnet3 and its major differences from ESPnet2.
 
-Slides: [SLT2026_Part1_slides.ipynb](SLT2026_Part1_slides.ipynb)
+Slides: [SLT2026_Part1_slides.ipynb](SLT2026_Part1_slides.ipynb) ([open in Colab](https://colab.research.google.com/github/espnet/ESPnet3Tutorial-SLT2026/blob/main/SLT2026_Part1_slides.ipynb))
 
 ### 2. Data and Experiment Design in ESPnet3 (Masao Someki, 20 min)
 
