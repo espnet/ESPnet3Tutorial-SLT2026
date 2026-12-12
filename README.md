@@ -50,7 +50,7 @@ Slides: [Part 3 slides](https://docs.google.com/presentation/d/1hNudS0Aw43L37zBg
 
 Notebook: [ESPnet3_Tutorial_Bagpiper_HF_Jobs.ipynb](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY)
 
-### Break (10 min)
+### Q&A and Break (10 min)
 
 ### 4. Efficient Fine-tuning and Adaptation II (Samuele Cornell, 15 min)
 
