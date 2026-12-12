@@ -26,19 +26,27 @@ This tutorial is a practical introduction to ESPnet3 for speech research with fo
 | 6 | Evaluation of Modern Speech Systems | Eric Bezzam | 20 min |
 | 7 | Open Problems and Discussion | Shinji Watanabe | 5 min |
 
+Main slide deck: [SLT 2026 tutorial slides](https://docs.google.com/presentation/d/1M0GXZk6JW2AAtIx-fsWNOz8cXXsv10kLv22Q-Rpke7k). The notebooks open in Google Colab. To run a notebook, select "File > Save a copy in Drive".
+
 ### 1. Speech Research in the Foundation Model Era (Shinji Watanabe, 10 min)
 
 We discuss how foundation models are changing speech research and why speech-specific frameworks remain important. We then introduce ESPnet3 and its major differences from ESPnet2.
+
+Slides: [SLT2026_Part1_slides.ipynb](SLT2026_Part1_slides.ipynb)
 
 ### 2. Data and Experiment Design in ESPnet3 (Masao Someki, 20 min)
 
 We introduce the data organization of ESPnet3, dataset sharding, scalable I/O with OmniIO, and recipe design, together with a lightweight hands-on example.
 
+Slides: [Part 2 slides](https://docs.google.com/presentation/d/1Z7o7dIR8nP19NmSHePVB7sKax0alIht8)
+
 Notebook: [ESPnet3_Tutorial_Bagpiper_HF_Jobs.ipynb](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY)
 
-### 3. Efficient Fine-tuning and Adaptation (Masao Someki and Jinchuan Tian, 30 min)
+### 3. Efficient Fine-tuning and Adaptation (Masao Someki and Jinchuan Tian, 25 min)
 
 We cover practical fine-tuning of large-scale speech models and speech foundation models, including Bagpiper. We also introduce the native ESPnet3 support for ATLAS for agent-assisted experimental iteration.
+
+Slides: [Part 3 slides](https://docs.google.com/presentation/d/1hNudS0Aw43L37zBgRIhUPP8WW8DhSl2g)
 
 Notebook: [ESPnet3_Tutorial_Bagpiper_HF_Jobs.ipynb](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY)
 
@@ -65,20 +73,6 @@ Notebook: [Evaluation_of_Modern_Speech_Systems.ipynb](https://colab.research.goo
 ### 7. Open Problems and Discussion (Shinji Watanabe, 5 min)
 
 We conclude with open challenges and future directions for ESPnet3 and for community-driven speech research infrastructure.
-
-## Slides and notebooks
-
-| Session | Slides | Notebook |
-| --- | --- | --- |
-| All | [Main slide deck](https://docs.google.com/presentation/d/1M0GXZk6JW2AAtIx-fsWNOz8cXXsv10kLv22Q-Rpke7k) |  |
-| 1 | [Part 1 slides (notebook)](SLT2026_Part1_slides.ipynb) |  |
-| 2 | [Part 2 slides](https://docs.google.com/presentation/d/1Z7o7dIR8nP19NmSHePVB7sKax0alIht8) | [Data organization and Bagpiper fine-tuning](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY) |
-| 3 | [Part 3 slides](https://docs.google.com/presentation/d/1hNudS0Aw43L37zBgRIhUPP8WW8DhSl2g) | [Data organization and Bagpiper fine-tuning](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY) |
-| 4 |  | [Speech enhancement adaptation without clean speech with SNOAR](https://colab.research.google.com/drive/1qOqQnQUt29Dm8p-mCRbf9lauqGTs8pnY) |
-| 5 |  | [Evaluation hands-on](https://colab.research.google.com/drive/1VQcxghko7F2Pgu85MVMSKDj6Z43vpXnb) |
-| 6 |  | [Evaluation of modern speech systems](https://colab.research.google.com/drive/1-mIG-yjyMuJQfaBXQVXTXfv3t0dQLDYa) |
-
-The notebooks open in Google Colab. To run a notebook, select "File > Save a copy in Drive".
 
 ## Resources
 
