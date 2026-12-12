@@ -62,7 +62,7 @@ Notebook: [ESPnet3Tutorial-SLT2026_SNOAR_Adaptation.ipynb](https://colab.researc
 
 We go from traditional metrics (e.g., the Perceptual Evaluation of Speech Quality, PESQ) to recent advances in quality prediction. We discuss the reliability of metrics and why no single metric captures all aspects of speech quality. The session uses VERSA (Versatile Evaluation of Speech and Audio) and a new model for quality prediction.
 
-Notebook: [ESPnet3Tutorial-SLT2026_Part4_Evaluation.ipynb](https://colab.research.google.com/drive/1VQcxghko7F2Pgu85MVMSKDj6Z43vpXnb)
+Notebook: [ESPnet3Tutorial-SLT2026_Speech_Quality.ipynb](https://colab.research.google.com/drive/1VQcxghko7F2Pgu85MVMSKDj6Z43vpXnb)
 
 ### 6. Evaluation of Modern Speech Systems (Eric Bezzam, 20 min)
 
