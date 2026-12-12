@@ -50,7 +50,7 @@ Slides: [ESPnet3Tutorial-SLT2026_Part3_Efficiency.pptx](ESPnet3Tutorial-SLT2026_
 
 Notebook: [ESPnet3Tutorial-SLT2026_Bagpiper_HF_Jobs.ipynb](ESPnet3Tutorial-SLT2026_Bagpiper_HF_Jobs.ipynb) ([open in Colab](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY))
 
-### Q&A and Break (10 min)
+### Q&A and Break (5 min)
 
 ### 4. Efficient Fine-tuning and Adaptation II (Samuele Cornell, 15 min)
 
@@ -77,4 +77,4 @@ We conclude with open challenges and future directions for ESPnet3 and for commu
 ## Resources
 
 - ESPnet: https://github.com/espnet/espnet
-- ESPnet3 paper: https://arxiv.org/abs/2606.21854
+- ESPnet3 paper (Interspeech 2026): [ISCA Archive](https://www.isca-archive.org/interspeech_2026/someki26_interspeech.html) · [arXiv](https://arxiv.org/abs/2606.21854)
