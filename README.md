@@ -19,7 +19,7 @@ This tutorial is a practical introduction to ESPnet3 for speech research with fo
 | --- | --- | --- | --- |
 | 1 | Speech Research in the Foundation Model Era | Shinji Watanabe | 10 min |
 | 2 | Data and Experiment Design in ESPnet3 | Masao Someki | 20 min |
-| 3 | Efficient Fine-tuning and Adaptation | Masao Someki, Jinchuan Tian | 30 min |
+| 3 | Efficient Fine-tuning and Adaptation | Masao Someki, Jinchuan Tian | 25 min |
 |  | Q&A and break |  | 10 min |
 | 4 | Efficient Fine-tuning and Adaptation II | Samuele Cornell | 15 min |
 | 5 | Speech Quality and Intelligibility (hands-on) | Yu Tsao | 20 min |
