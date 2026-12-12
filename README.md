@@ -18,6 +18,7 @@ This tutorial is a practical introduction to ESPnet3 for speech research with fo
 | Sessions | Slides |
 | --- | --- |
 | All | [Main slide deck](https://docs.google.com/presentation/d/1M0GXZk6JW2AAtIx-fsWNOz8cXXsv10kLv22Q-Rpke7k) |
+| 1 | [Part 1 slides (notebook)](SLT2026_Part1_slides.ipynb) |
 | 2 | [Part 2: Data and Experiment Design in ESPnet3](https://docs.google.com/presentation/d/1Z7o7dIR8nP19NmSHePVB7sKax0alIht8) |
 | 3 | [Part 3: Efficient Fine-tuning and Adaptation](https://docs.google.com/presentation/d/1hNudS0Aw43L37zBgRIhUPP8WW8DhSl2g) |
 
@@ -36,11 +37,11 @@ To run a notebook, open the link and select "File > Save a copy in Drive".
 
 | # | Session | Presenter | Duration |
 | --- | --- | --- | --- |
-| 1 | Speech Research in the Foundation Model Era | Shinji Watanabe | 10 min |
+| 1 | Speech Research in the Foundation Model Era | Shinji Watanabe | 5 min |
 | 2 | Data and Experiment Design in ESPnet3 | Masao Someki | 20 min |
 | 3 | Efficient Fine-tuning and Adaptation | Masao Someki, Jinchuan Tian | 30 min |
-|  | Q&A and break |  | 10 + 10 min |
-| 4 | Efficient Fine-tuning and Adaptation II | Samuele Cornell | 10 min |
+|  | Q&A and break |  | 10 min |
+| 4 | Efficient Fine-tuning and Adaptation II | Samuele Cornell | 15 min |
 | 5 | Speech Quality and Intelligibility (hands-on) | Yu Tsao | 20 min |
 | 6 | Evaluation of Modern Speech Systems | Eric Bezzam | 20 min |
 | 7 | Open Problems and Discussion | Shinji Watanabe | 10 min |
@@ -63,7 +64,7 @@ Notebook: [ESPnet3_Tutorial_Bagpiper_HF_Jobs.ipynb](https://colab.research.googl
 
 ### Break (10 min)
 
-### 4. Efficient Fine-tuning and Adaptation II (Samuele Cornell, 10 min)
+### 4. Efficient Fine-tuning and Adaptation II (Samuele Cornell, 15 min)
 
 We cover self-training and adaptation for speech enhancement without clean speech, using the SNOAR framework. The session also shows the combination of the FRONTia VAD with SNOAR.
 
@@ -81,7 +82,7 @@ We discuss reproducible and multi-dimensional evaluation, including the limitati
 
 Notebook: [Evaluation_of_Modern_Speech_Systems.ipynb](https://colab.research.google.com/drive/1-mIG-yjyMuJQfaBXQVXTXfv3t0dQLDYa)
 
-### 7. Open Problems and Discussion (Shinji Watanabe, 10 min)
+### 7. Open Problems and Discussion (Shinji Watanabe, 5 min)
 
 We conclude with open challenges and future directions for ESPnet3 and for community-driven speech research infrastructure.
 
