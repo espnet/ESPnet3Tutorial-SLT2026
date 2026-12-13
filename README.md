@@ -38,13 +38,13 @@ Notebook: [ESPnet3Tutorial-SLT2026_Part1_Slides.ipynb](ESPnet3Tutorial-SLT2026_P
 
 We introduce the data organization of ESPnet3, dataset sharding, scalable I/O with OmniIO, and recipe design, together with a lightweight hands-on example.
 
-Notebook: [ESPnet3Tutorial-SLT2026 Part2-5) ([open in Colab](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY))
+Notebook (covers Sessions 2, 3, and 5): [ESPnet3Tutorial-SLT2026_Part2_5.ipynb](ESPnet3Tutorial-SLT2026_Part2_5.ipynb) ([open in Colab](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY))
 
 ### 3. Efficient Fine-tuning and Adaptation (Masao Someki and Jinchuan Tian, 25 min)
 
 We cover practical fine-tuning of large-scale speech models and speech foundation models, including Bagpiper. We also introduce the native ESPnet3 support for ATLAS (Agentic ASR Tuning for Research Labor Scaling) for agent-assisted experimental iteration.
 
-Notebook: [ESPnet3Tutorial-SLT2026 Part2-5) ([open in Colab](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY))
+Notebook (shared with Sessions 2, 3, and 5): [ESPnet3Tutorial-SLT2026_Part2_5.ipynb](ESPnet3Tutorial-SLT2026_Part2_5.ipynb) ([open in Colab](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY))
 
 ### Q&A and Break (5 min)
 
@@ -52,19 +52,19 @@ Notebook: [ESPnet3Tutorial-SLT2026 Part2-5) ([open in Colab](https://colab.resea
 
 We cover self-training and adaptation for speech enhancement without clean speech, using the SNOAR (Self-training with Noise filtering, Observation adding, and Remixing) framework.
 
-Notebook: [ESPnet3Tutorial-SLT2026_SNOAR_Adaptation.ipynb](ESPnet3Tutorial-SLT2026_SNOAR_Adaptation.ipynb) ([open in Colab](https://colab.research.google.com/drive/1qOqQnQUt29Dm8p-mCRbf9lauqGTs8pnY))
+Notebook: [ESPnet3Tutorial-SLT2026_Part4_SNOAR_Adaptation.ipynb](ESPnet3Tutorial-SLT2026_Part4_SNOAR_Adaptation.ipynb) ([open in Colab](https://colab.research.google.com/drive/1qOqQnQUt29Dm8p-mCRbf9lauqGTs8pnY))
 
 ### 5. Speech Quality and Intelligibility, hands-on (Yu Tsao, 20 min)
 
 We go from traditional metrics (e.g., the Perceptual Evaluation of Speech Quality, PESQ) to recent advances in quality prediction. We discuss the reliability of metrics and why no single metric captures all aspects of speech quality. The session uses VERSA (Versatile Evaluation of Speech and Audio) and a new model for quality prediction.
 
-Notebook: [ESPnet3Tutorial-SLT2026 Part2-5) ([open in Colab](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY))
+Notebook (shared with Sessions 2, 3, and 5): [ESPnet3Tutorial-SLT2026_Part2_5.ipynb](ESPnet3Tutorial-SLT2026_Part2_5.ipynb) ([open in Colab](https://colab.research.google.com/drive/1orfgucSgO7_WmieqTYRN62bD1EpvShaY))
 
 ### 6. Evaluation of Modern Speech Systems (Eric Bezzam, 20 min)
 
 We discuss reproducible and multi-dimensional evaluation, including the limitations of relying on a single metric.
 
-Notebook: [ESPnet3Tutorial-SLT2026_Evaluation_of_Modern_Speech_Systems.ipynb](ESPnet3Tutorial-SLT2026_Evaluation_of_Modern_Speech_Systems.ipynb) ([open in Colab](https://colab.research.google.com/drive/1-mIG-yjyMuJQfaBXQVXTXfv3t0dQLDYa))
+Notebook: [ESPnet3Tutorial-SLT2026_Part6_Evaluation_of_Modern_Speech_Systems.ipynb](ESPnet3Tutorial-SLT2026_Part6_Evaluation_of_Modern_Speech_Systems.ipynb) ([open in Colab](https://colab.research.google.com/drive/1-mIG-yjyMuJQfaBXQVXTXfv3t0dQLDYa))
 
 ### 7. Open Problems and Discussion (Shinji Watanabe, 5 min)
 
