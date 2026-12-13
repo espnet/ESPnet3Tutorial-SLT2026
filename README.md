@@ -8,7 +8,7 @@ Presenters:
 - Masao Someki (Carnegie Mellon University)
 - Jinchuan Tian (Carnegie Mellon University)
 - Samuele Cornell (Carnegie Mellon University)
-- Yu Tsao (Academia Sinica; Chung Yuan Christian University)
+- Yu Tsao (Academia Sinica)
 - Eric Bezzam (Hugging Face)
 
 This tutorial is a practical introduction to ESPnet3 for speech research with foundation models. It covers data organization, fine-tuning and adaptation, speech enhancement without clean speech, speech quality assessment, evaluation, and the ESPnet3 support for ATLAS (Agentic ASR Tuning for Research Labor Scaling), a framework for agent-assisted experimentation in automatic speech recognition (ASR). The sessions combine slides with hands-on notebooks that run on Google Colab.
