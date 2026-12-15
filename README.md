@@ -15,7 +15,7 @@ This tutorial is a practical introduction to ESPnet3 for speech research with fo
 
 ## Hugging Face credits
 
-This tutorial provides Hugging Face compute credits to participants. The credits pay for the GPU fine-tuning exercise in Session 3, which runs on Hugging Face Jobs from [ESPnet3Tutorial-SLT2026_Part2_5.ipynb](ESPnet3Tutorial-SLT2026_Part2_5.ipynb).
+Hugging Face sponsors this tutorial and provides compute credits to participants. The credits pay for the GPU fine-tuning exercise in Session 3, which runs on Hugging Face Jobs from [ESPnet3Tutorial-SLT2026_Part2_5.ipynb](ESPnet3Tutorial-SLT2026_Part2_5.ipynb).
 
 1. Get the claim link, which is shared with participants during the tutorial.
 2. Sign in to your Hugging Face account (create one if needed).
