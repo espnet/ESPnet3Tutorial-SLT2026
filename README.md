@@ -13,6 +13,16 @@ Presenters:
 
 This tutorial is a practical introduction to ESPnet3 for speech research with foundation models. It covers data organization, fine-tuning and adaptation, speech enhancement without clean speech, speech quality assessment, evaluation, and the ESPnet3 support for ATLAS (Agentic ASR Tuning for Research Labor Scaling), a framework for agent-assisted experimentation in automatic speech recognition (ASR). The sessions combine slides with hands-on notebooks that run on Google Colab.
 
+## Hugging Face credits
+
+This tutorial provides Hugging Face compute credits to participants. The credits pay for the GPU fine-tuning exercise in Session 3, which runs on Hugging Face Jobs from [ESPnet3Tutorial-SLT2026_Part2_5.ipynb](ESPnet3Tutorial-SLT2026_Part2_5.ipynb).
+
+1. Get the claim link, which is shared with participants during the tutorial.
+2. Sign in to your Hugging Face account (create one if needed).
+3. Open the claim link and click **Claim Credits**.
+
+Running the training job in Session 3 consumes these credits.
+
 ## Program
 
 | # | Session | Presenter | Duration |
